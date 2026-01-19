@@ -1,5 +1,6 @@
 cd theDirectory
 cd left
 cd down
-cd beginnings
+cd beginning
+cat README
 PWD
