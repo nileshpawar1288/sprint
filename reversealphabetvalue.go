@@ -4,11 +4,12 @@ import "fmt"
 
 func ReverseAlphabetValue(ch rune) rune {
 
-	return rune(122 - (int(ch) - 97))
+	return 'a' + ('z' - ch)
 
 }
 
 func main() {
-	fmt.Println(ReverseAlphabetValue('b'))
+
+	fmt.Println(ReverseAlphabetValue('a'))
 
 }
