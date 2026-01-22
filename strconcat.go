@@ -1,6 +1,6 @@
 package main
 
-import "fmt"
+
 
 func StrConcat(s1, s2, delim string) string {
 
@@ -12,6 +12,6 @@ func StrConcat(s1, s2, delim string) string {
 
 func main() {
 
-	fmt.Println(StrConcat("is", "this", "workin"))
+	println(StrConcat("is", "this", "workin"))
 
 }
