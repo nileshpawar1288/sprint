@@ -2,7 +2,7 @@ package main
 
 func IsNegative(n int) bool {
 
-	if n > 0 {
+	if n >= 0 {
 
 		return false
 
@@ -12,8 +12,3 @@ func IsNegative(n int) bool {
 
 }
 
-func main() {
-
-	print(IsNegative(7))
-
-}
