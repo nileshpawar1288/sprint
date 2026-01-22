@@ -1,15 +1,7 @@
-package main
-
-import "fmt"
+package sprint
 
 func ReverseAlphabetValue(ch rune) rune {
 
 	return 'a' + ('z' - ch)
-
-}
-
-func main() {
-
-	fmt.Println(ReverseAlphabetValue('a'))
 
 }
