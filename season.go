@@ -13,6 +13,6 @@ func Season(month string) string {
 	case "sep", "oct", "nov":
 		return ("autumn")
 	default:
-		return ("invalid input")
+		return (" invalid input: " + month)
 	}
 }
