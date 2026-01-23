@@ -16,7 +16,3 @@ func IntVsFloat(i int, f float32) string {
 		return "Same"
 	}
 }
-
-func main() {
-	fmt.Println(IntVsFloat(5, 8.8))
-}
