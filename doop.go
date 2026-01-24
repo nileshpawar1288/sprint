@@ -28,7 +28,3 @@ func Doop(a int, op string, b int) int {
 
 }
 
-
-func main() {
-	Print(Doop(5, "%", 5))
-}
