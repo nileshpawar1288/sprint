@@ -1,6 +1,6 @@
 package main
 
-import "fmt"
+
 
 func Accumulate(n int) int {
 	sum := 0
