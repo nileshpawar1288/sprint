@@ -9,7 +9,7 @@ func Doop(a int, op string, b int) int {
 	case "-":
 		return (a - b)
 	case "/":
-		if a == 0 {
+		if b == 0 {
 			return 0
 		} else {
 			return a / b
@@ -17,7 +17,7 @@ func Doop(a int, op string, b int) int {
 	case "*":
 		return (a * b)
 	case "%":
-		if a == 0 {
+		if b == 0 {
 			return 0
 		} else {
 			return a % b
