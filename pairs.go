@@ -16,7 +16,6 @@ func Pairs() string {
 	str = str[:len(str)-2]
 	return str
 }
-
 func main() {
 	fmt.Println(Pairs())
 }
