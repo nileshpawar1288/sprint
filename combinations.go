@@ -8,9 +8,9 @@ func Combinations() string {
 	for i := 0; i < 8; i++ {
 		for j := i + 1; j < 9; j++ {
 			for k := j + 1; k < 10; k++ {
-			fmt.Sprintf("%d%d%d, ", i, j, k)
+			result += fmt.Sprintf("%d%d%d, ", i, j, k)
 			}
 		}
 	}
-	fmt.Println("")
+	return result[:len(result)-2]
 }
