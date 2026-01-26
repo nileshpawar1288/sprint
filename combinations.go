@@ -12,5 +12,5 @@ func Combinations() string {
 			}
 		}
 	}
-	return("")
+	fmt.Println("")
 }
