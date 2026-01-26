@@ -1,6 +1,5 @@
 package main
 
-import "fmt"
 
 
 func Combinations() string {
@@ -13,5 +12,5 @@ func Combinations() string {
 			}
 		}
 	}
-	fmt.Println("")
+	return("")
 }
