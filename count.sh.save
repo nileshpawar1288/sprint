@@ -1,0 +1,11 @@
+sprint$ find . | wc -l
+144
+k-npawar@c3r1p7:~/sprint$ total=(find . | wc -l)
+bash: syntax error near unexpected token `|'
+k-npawar@c3r1p7:~/sprint$ total=$(find . | wc -l)
+k-npawar@c3r1p7:~/sprint$ total2=$((total*5))
+k-npawar@c3r1p7:~/sprint$ printf "\t\vTotal files * 5: "$total2"\v\n" 
+	
+        Total files * 5: 720
+find . | wc -l
+
