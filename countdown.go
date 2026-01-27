@@ -6,7 +6,7 @@ func Countdown(n int) string {
 	result := ""                                  //empty string
 
 	for i := n; i > 0; i -= 2 {                   // countdown by 2
-		result += fmt.Sprint(i) + ", "
+		result += string(rune(i)+'0') + ", "
 	}
 
                                                 	// add final part
