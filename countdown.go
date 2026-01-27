@@ -1,6 +1,5 @@
 package main
 
-import "fmt"
 
 func Countdown(n int) string {
 	result := ""                                  //empty string
