@@ -1,6 +1,6 @@
 package main
 
-import "fmt"
+
 
 func GenerateRange(min, max int) []int {
 
