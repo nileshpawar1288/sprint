@@ -1,6 +1,6 @@
 package main
 
-import "fmt"
+//import "fmt"
 
 func BalanceOut(arr []bool) []bool {
 
