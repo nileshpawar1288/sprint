@@ -1,8 +1,6 @@
 package main
 
 
-)
-
 func SortIntegerTable(table []int) []int {
 
 	swapped := true
