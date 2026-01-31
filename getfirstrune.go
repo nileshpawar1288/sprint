@@ -1,6 +1,6 @@
 package main
 
-\\ import  "fmt"
+// import  "fmt"
 
 func GetFirstRune(s string) rune {
 
@@ -11,7 +11,7 @@ func GetFirstRune(s string) rune {
 
 
 
- \\  func main() {
-\\	fmt.Println(GetFirstRune("mood"))
+ //  func main() {
+//	fmt.Println(GetFirstRune("mood"))
 
-\\ }
+// }
