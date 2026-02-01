@@ -1,6 +1,6 @@
 package main
 
-import "fmt"
+//import "fmt"
 
 func GetLastRune(s string) rune {
 	var last rune
