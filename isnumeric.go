@@ -2,7 +2,7 @@ package main
 
 //import "fmt"
 
-func IsLower(s string) bool {
+func IsNumeric(s string) bool {
 
 	if s == "" {
 		return false // Or true, depending on requirements for empty strings
