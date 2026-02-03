@@ -1,6 +1,6 @@
 package main
 
-import "fmt"
+//import "fmt"
 
 func IsLower(s string) bool {
 
@@ -15,8 +15,8 @@ func IsLower(s string) bool {
 	return true
 }
 
-func main() {
-	fmt.Println(IsLower("hello"))
+//func main() {
+//	fmt.Println(IsLower("hello"))
 
-}
+//}
 
