@@ -1,8 +1,8 @@
 package main
 
 //import (
-	"fmt"
-	"unicode"
+//	"fmt"
+//	"unicode"
 )
 
 func IsLower(s string) bool {
