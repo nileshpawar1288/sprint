@@ -3,13 +3,12 @@ package main
 //import "fmt"
 
 func StrConcatWith(strs []string, sep string) string {
-
-var new string
-
-
-for i := range strs {
-   new += strs[1] + sep
-   }
- return new[:len(new)-len(sep)]
-
+	if len(strs) == 0 {
+		return ""
+	
+	result := strs[0]
+	for i := 1; i < len(strs); i++ {
+		result += sep + strs[i]
+	}
+	return result
 }
